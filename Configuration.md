@@ -1,0 +1,1 @@
+ 1. Create a `.yml` file in an appropriate folder, e.g. `$HOME/.local/metricbot`
